@@ -1,0 +1,16 @@
+{
+  "name": "JFA;LKJD KBE",
+  "short_name": "JFA KBE",
+  "description": "A mysterious futuristic digital entity brand.",
+  "start_url": "/jfa-digital-entity/",
+  "display": "standalone",
+  "background_color": "#050507",
+  "theme_color": "#050507",
+  "icons": [
+    {
+      "src": "/jfa-digital-entity/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
